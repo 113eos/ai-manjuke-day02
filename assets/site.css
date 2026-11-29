@@ -42,3 +42,13 @@
 .station-figure figcaption{display:flex;flex-wrap:wrap;gap:6px 15px;padding:9px 12px;color:#c51f1a;font-size:14px;font-weight:800;line-height:1.45}
 .station-layout .prompt{margin:0;max-height:min(63svh,650px)}
 @media(max-width:850px){.station-layout{grid-template-columns:1fr}.station-layout .prompt{max-height:52svh}.station-figure img{max-height:48svh}.station-tag{font-size:12px;gap:4px;padding:4px 6px}.station-figure figcaption{font-size:13px}}
+/* Weight comparison page: paired native vertical video players and source prompts. */
+.gravity-video-grid,.gravity-prompt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.gravity-video{margin:0;display:flex;flex-direction:column;align-items:center;min-width:0;padding:12px;border:1px solid var(--line,#334155);border-radius:12px;background:var(--panel,#111827)}
+.gravity-video video{display:block;width:auto;max-width:100%;height:min(42svh,420px);aspect-ratio:9/16;object-fit:contain;background:#080b12;border-radius:8px}
+.gravity-video figcaption{display:flex;justify-content:space-between;gap:10px;width:100%;padding-top:8px;font-size:14px}
+.gravity-video figcaption span{opacity:.75}
+.gravity-prompt-grid .prompt{min-width:0;max-height:32svh;overflow:auto}
+.gravity-prompt-grid .prompt-head{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:var(--panel,#111827);z-index:1}
+.gravity-prompt-grid .prompt pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:760px){.gravity-video-grid,.gravity-prompt-grid{grid-template-columns:1fr}.gravity-video video{height:min(52svh,520px)}.gravity-prompt-grid .prompt{max-height:38svh}}
