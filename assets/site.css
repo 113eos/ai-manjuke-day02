@@ -28,3 +28,17 @@
 @media(max-width:800px){.slide.hero-slide{padding-top:12px;padding-bottom:68px}.hero-grid{grid-template-columns:1fr;gap:14px}.hero-grid h1{font-size:clamp(32px,8vw,46px)}.hero-grid .intro{font-size:14px;line-height:1.5;margin-bottom:8px}.hero-grid .chips{gap:5px;margin-bottom:8px}.hero-grid .chip{font-size:11px;padding:3px 8px}.hero-grid .take{font-size:13px;padding:8px 10px}.hero-slide .manifesto{min-height:190px;padding:17px}.hero-slide .manifesto h2{font-size:25px;margin:13px 0}.hero-slide .manifesto .eyebrow{font-size:11px}.hero-slide .sequence span{font-size:11px;padding:4px 6px}}
 
 .material-quicklinks{margin:14px 0;padding:12px 16px;background:#fff;border:1px solid var(--rule);border-radius:8px}.material-quicklinks summary{cursor:pointer;color:var(--blue2);font-weight:800}.material-quicklinks a,.material-quicklinks button{display:inline-block;margin:10px 12px 0 0;color:var(--blue);font:700 14px var(--sans)}.material-quicklinks button{border:0;background:transparent;cursor:pointer;text-decoration:underline;padding:0}.material-list{display:grid;gap:10px}.material-list a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;background:white;border:1px solid var(--rule);color:var(--ink);text-decoration:none}.material-list a:hover{border-color:var(--blue);background:#e9edff}.material-list small{font-size:12px;color:var(--muted)}.material-mapcard{width:100%;text-align:left;border:1px solid var(--rule);background:white;font:inherit;cursor:pointer}.material-mapcard:hover{border-color:var(--blue);background:#e9edff}
+
+/* 人物站位示例：红色标注直接叠加在角色照片上，提示词与图并排展示。 */
+.station-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,.8fr);gap:18px;align-items:start;margin:14px 0 20px}
+.station-figure{min-width:0;margin:0;background:#fff;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.station-frame{position:relative;width:100%;line-height:0;background:#111a30}
+.station-frame img{display:block;width:100%;max-width:100%;max-height:none;height:auto;object-fit:contain;margin:0}
+.station-arrows{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.station-arrows path{fill:none;stroke:#ed332b;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #0008)}
+.station-tag{position:absolute;display:flex;align-items:baseline;gap:7px;max-width:48%;padding:5px 9px;background:#fffdf2ed;border:2px solid #ed332b;border-radius:6px;color:#c51f1a;line-height:1.2;box-shadow:0 2px 8px #0004;font-size:clamp(12px,1.2vw,16px);white-space:nowrap}
+.station-tag b{font-weight:850}.station-tag small{font-size:.88em;font-weight:750}
+.station-cole{left:2.5%;top:3%}.station-betti{right:2.5%;top:3%}.station-table{left:50%;bottom:3%;transform:translateX(-50%)}
+.station-figure figcaption{display:flex;flex-wrap:wrap;gap:6px 15px;padding:9px 12px;color:#c51f1a;font-size:14px;font-weight:800;line-height:1.45}
+.station-layout .prompt{margin:0;max-height:min(63svh,650px)}
+@media(max-width:850px){.station-layout{grid-template-columns:1fr}.station-layout .prompt{max-height:52svh}.station-figure img{max-height:48svh}.station-tag{font-size:12px;gap:4px;padding:4px 6px}.station-figure figcaption{font-size:13px}}
