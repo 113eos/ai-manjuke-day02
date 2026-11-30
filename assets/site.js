@@ -1,4 +1,10 @@
 (()=>{
+ const mediaPath=/\.(?:avif|bmp|gif|jpe?g|png|svg|webp|mp4|m4v|mov|webm|ogv|mp3|wav|flac)$/i;
+ document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video'))e.preventDefault()});
+ document.addEventListener('dragstart',e=>{if(e.target.closest('img,video'))e.preventDefault()});
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;try{if(mediaPath.test(new URL(a.href,location.href).pathname))e.preventDefault()}catch{}});
+ document.querySelectorAll('video').forEach(v=>{v.setAttribute('controlslist','nodownload');v.setAttribute('draggable','false')});
+ document.querySelectorAll('img').forEach(img=>img.setAttribute('draggable','false'));
  const slides=[...document.querySelectorAll('.slide')], map=document.getElementById('coursemap'), dir=document.getElementById('directory'), materials=document.getElementById('materials'), items=document.getElementById('directory-items');
  const groups=new Map();
  slides.forEach((s,i)=>{const c=s.dataset.ch; if(!groups.has(c))groups.set(c,[]);const a=document.createElement('a');a.href='#slide-'+(i+1);a.dataset.slide=String(i+1);a.innerHTML=`<small>${String(i+1).padStart(2,'0')}</small><span>${s.dataset.title}</span>`;groups.get(c).push(a)});
