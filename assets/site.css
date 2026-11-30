@@ -53,3 +53,79 @@
 .gravity-prompt-grid .prompt pre{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:760px){.gravity-video-grid,.gravity-prompt-grid{grid-template-columns:1fr}.gravity-video video{height:min(52svh,520px)}.gravity-prompt-grid .prompt{max-height:38svh}}
 .tool-entry-grid{align-items:stretch}.tool-entry-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:190px}.tool-entry-card h2{margin:0;font-size:20px;color:var(--ink)}.tool-entry-card p{margin:0 0 6px}.tool-entry-link{display:inline-flex;align-items:center;margin-top:auto;padding:8px 12px;border:1px solid var(--blue);border-radius:6px;background:#e9edff;color:var(--blue2);font-weight:800;text-decoration:none}.tool-entry-link:hover{background:var(--blue);color:#fff}
+
+/* 投屏阅读：统一放大正文与辅助信息，并扩大横向内容区 */
+:root{--course-width:1440px}
+.slide{padding-top:clamp(22px,2.8vw,42px);padding-bottom:76px}
+.slide h1{max-width:1440px;font-size:clamp(34px,3.8vw,58px)}
+.keyline{max-width:1440px;font-size:clamp(20px,1.35vw,23px);padding:16px 20px;margin-bottom:18px}
+.content{max-width:1440px;font-size:clamp(19px,1.2vw,21px);line-height:1.65}
+.content p{margin:8px 0 12px}
+.content ul,.content ol{margin:8px 0 14px}
+.content li{padding:3px 0}
+.content table{font-size:clamp(17px,1.05vw,19px);line-height:1.55}
+.content th,.content td{padding:12px 16px}
+.eyebrow{font-size:14px;margin-bottom:16px}
+.eyebrow span.page-meta{font-size:14px;padding:6px 11px}
+.top-actions button,.pager button,#close-dir{font-size:14px}
+.brand strong{font-size:18px}
+.day{font-size:14px}
+.steps li::before{font-size:15px}
+.prompt>b{font-size:16px}
+.prompt pre{font-size:16px;line-height:1.7}
+.copy-button{font-size:14px}
+.example-media figcaption,.media-slot figcaption,.gravity-video figcaption{font-size:16px}
+.interface-shot figcaption{font-size:15px}
+.prompt-slot>p{font-size:15px}
+.mapcard span,.mapcard small{font-size:13px}
+.mapcard b{font-size:18px}
+.directory-group h3{font-size:16px}
+.directory-group a{font-size:16px;padding:8px 10px}
+.directory-group small{font-size:13px}
+.material-list small{font-size:14px}
+.material-quicklinks a,.material-quicklinks button{font-size:16px}
+.hero-grid .chip{font-size:15px}
+.hero-slide .sequence span{font-size:14px}
+@media(max-width:800px){
+ .slide{padding:20px 18px 76px}
+ .slide h1{font-size:clamp(32px,6vw,42px)}
+ .eyebrow{font-size:12px}
+ .eyebrow span.page-meta{font-size:13px}
+ .keyline{font-size:18px;padding:13px 15px}
+ .content{font-size:18px;line-height:1.65}
+ .content table{font-size:16px}
+ .content th,.content td{padding:10px 11px}
+ .prompt pre{font-size:14px}
+ .prompt>b{font-size:15px}
+ .copy-button{font-size:13px}
+ .example-media figcaption,.media-slot figcaption,.gravity-video figcaption{font-size:15px}
+ .interface-shot figcaption{font-size:14px}
+ .mapcard span,.mapcard small{font-size:12px}
+ .directory-group a{font-size:15px}
+ .hero-grid .chip{font-size:13px}
+ .hero-slide .sequence span{font-size:12px}
+}
+@media(max-width:520px){
+ .content{font-size:17px}
+ .content table{font-size:15px}
+ .content th,.content td{padding:8px}
+ .prompt pre{font-size:13px}
+ .eyebrow span.page-meta{font-size:12px}
+}
+
+#pagecount{font-size:14px}
+.station-tag{font-size:clamp(14px,1.1vw,16px)}
+.station-figure figcaption{font-size:16px}
+.prompt-slot .slot-mark,.duration-slot .slot-mark{font-size:15px}
+.hero-grid .intro{font-size:clamp(17px,1.25vw,19px)}
+.hero-grid .take{font-size:17px}
+.hero-slide .manifesto .stamp,.hero-slide .manifesto .eyebrow{font-size:14px}
+.hero-slide .sequence i{font-size:14px}
+@media(max-width:850px){.station-tag{font-size:13px}.station-figure figcaption{font-size:15px}}
+@media(max-width:800px){.hero-grid .intro{font-size:16px}.hero-grid .take{font-size:15px}.hero-slide .manifesto .stamp,.hero-slide .manifesto .eyebrow{font-size:12px}}
+
+.interface-shot img{max-height:46vh}
+.example-media{max-width:1180px}
+.example-media video{max-height:54vh}
+.slide img,.slide video{max-height:calc(100svh - 190px)}
+@media(max-width:700px){.interface-shot img{max-height:48vh}}
