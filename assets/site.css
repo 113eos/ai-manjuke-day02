@@ -140,3 +140,7 @@ html,body{font-size:19px;line-height:1.65}
 
 /* Keep lesson media view-only in the browser UI. Public asset URLs still require server-side access control for enforcement. */
 .slide img,.slide video{-webkit-user-drag:none;-webkit-touch-callout:none;user-select:none}
+
+/* Give the step number its own visual column so it never collides with copy. */
+.steps li{padding-left:4.5em}
+.steps li::before{left:1em;width:2.2em;text-align:right}
