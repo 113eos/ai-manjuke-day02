@@ -144,3 +144,38 @@ html,body{font-size:19px;line-height:1.65}
 /* Give the step number its own visual column so it never collides with copy. */
 .steps li{padding-left:4.5em}
 .steps li::before{left:1em;width:2.2em;text-align:right}
+
+/* Cover spacing and Shanghai Urban Construction College identity */
+.brand-seal{width:42px;height:42px;object-fit:contain;background:#fff;border-radius:50%;border:1px solid #d4e8db}
+.brand strong{font-size:16px;letter-spacing:.01em}
+.hero-slide>.eyebrow{margin-bottom:clamp(20px,3vh,34px);letter-spacing:.06em}
+.hero-grid{gap:clamp(30px,4vw,58px);align-items:center}
+.hero-seal-lockup{display:flex;align-items:center;gap:14px;margin:0 0 clamp(22px,3vh,34px)}
+.hero-seal-lockup img{width:76px;height:76px;object-fit:contain;background:#fff;border:1px solid #d6e8dc;border-radius:50%;padding:3px;flex:0 0 auto}
+.hero-seal-lockup div{display:grid;gap:2px}
+.hero-seal-lockup strong{font-size:17px;letter-spacing:.04em;color:#16784d}
+.hero-seal-lockup span{font-size:13px;letter-spacing:.08em;color:#677386}
+.hero-grid h1{line-height:1.2;letter-spacing:-.045em;margin:0 0 22px}
+.hero-grid .intro{line-height:1.78;margin-bottom:20px}
+.hero-grid .chips{gap:9px;margin:0 0 20px}
+.hero-grid .chip{padding:6px 12px;line-height:1.45}
+.hero-grid .take{line-height:1.65;padding:14px 16px}
+.hero-slide .manifesto{padding:clamp(28px,3vw,40px);min-height:340px}
+.hero-slide .manifesto .eyebrow{margin-bottom:4px}
+.hero-slide .manifesto h2{line-height:1.4;margin:24px 0 22px}
+.hero-slide .sequence{gap:9px}
+.hero-slide .sequence span{padding:7px 10px}
+@media(max-width:800px){
+ .brand{gap:7px}.brand-seal{width:34px;height:34px}.brand strong{font-size:12px}.day{font-size:10px;padding:3px 6px}
+ .hero-slide>.eyebrow{margin-bottom:20px}
+ .hero-grid{gap:18px}
+ .hero-seal-lockup{gap:10px;margin-bottom:18px}
+ .hero-seal-lockup img{width:58px;height:58px}
+ .hero-seal-lockup strong{font-size:14px}
+ .hero-seal-lockup span{font-size:11px}
+ .hero-grid h1{line-height:1.24;margin-bottom:14px}
+ .hero-grid .intro{line-height:1.65;margin-bottom:12px}
+ .hero-grid .chips{gap:6px;margin-bottom:12px}
+ .hero-slide .manifesto{min-height:220px;padding:20px}
+ .hero-slide .manifesto h2{line-height:1.35;margin:16px 0}
+}
