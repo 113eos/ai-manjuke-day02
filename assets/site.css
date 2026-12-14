@@ -174,3 +174,14 @@ html,body{font-size:19px;line-height:1.65}
 .manifesto-seal{align-self:flex-start;width:clamp(240px,26vw,312px);height:clamp(240px,26vw,312px);object-fit:contain;background:#fff;border:2px solid #d6e8dc;border-radius:50%;padding:8px;box-shadow:0 12px 28px #071d5733;margin:0 0 16px;position:relative;z-index:1}
 .hero-slide .manifesto h2{margin:12px 0 18px}
 @media(max-width:800px){.manifesto-seal{width:192px;height:192px;margin-bottom:12px}.hero-slide .manifesto h2{margin:10px 0 14px}}
+
+
+/* FAQ section: overview directory and short-page rhythm */
+#slide-154 .faq-index{list-style:none;counter-reset:faq;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;padding:0;margin:12px 0 0}
+#slide-154 .faq-index li{counter-increment:faq;position:relative;display:flex;align-items:center;min-height:58px;margin:0;padding:10px 16px 10px 48px;background:#fff;border:1px solid var(--rule);border-left:4px solid var(--blue);border-radius:5px;font-size:clamp(17px,1.05em,21px);line-height:1.48}
+#slide-154 .faq-index li:nth-child(even){border-left-color:#93b600}
+#slide-154 .faq-index li::before{content:counter(faq,decimal-leading-zero);position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--blue);font:700 13px var(--mono)}
+.slide.faq-short .content{font-size:clamp(23px,1.55vw,28px);line-height:1.8}
+.slide.faq-short .content p{margin:0;padding:18px 22px;background:#fff;border-left:4px solid var(--lime);border-radius:5px}
+#slide-179 .content p{margin-top:0}
+@media(max-width:800px){#slide-154 .faq-index{grid-template-columns:1fr;gap:8px}#slide-154 .faq-index li{min-height:0;font-size:17px;padding:11px 12px 11px 44px}.slide.faq-short .content{font-size:19px;line-height:1.75}.slide.faq-short .content p{padding:15px 16px}}
