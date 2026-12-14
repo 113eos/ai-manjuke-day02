@@ -226,19 +226,19 @@ html,body{font-size:19px;line-height:1.65}
  #slide-155 .content p,#slide-163 .content p,#slide-168 .content p,#slide-179 .content p{font-size:29px;line-height:1.95;padding:30px 24px;min-height:58vh}
 }
 /* Fill the remaining three FAQ pages using their existing copy. */
-#slide-156 .content .steps{display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-height:clamp(420px,58vh,660px);margin:12px 0 0}
-#slide-156 .content .steps li{display:flex;align-items:center;min-height:clamp(68px,9.4vh,104px);padding:16px 24px;font-size:clamp(24px,1.75vw,32px);line-height:1.55}
+#slide-156 .content .steps{display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:clamp(380px,52vh,600px);margin:10px 0 0}
+#slide-156 .content .steps li{display:flex;align-items:center;min-height:clamp(60px,8vh,88px);padding:12px 20px;font-size:clamp(23px,1.6vw,29px);line-height:1.45}
 #slide-172 .content{display:flex;align-items:stretch;min-height:clamp(440px,62vh,700px);padding:12px 0 22px}
 #slide-172 .content>p{display:flex;align-items:center;width:100%;margin:0;padding:clamp(32px,5vw,72px);font-size:clamp(32px,2.65vw,48px);line-height:1.75}
-#slide-176 .content{min-height:clamp(470px,64vh,720px);gap:16px}
-#slide-176 .content>p{padding:clamp(24px,2.2vw,36px) clamp(26px,2.5vw,42px);font-size:clamp(27px,2.05vw,38px);line-height:1.8}
+#slide-176 .content{min-height:clamp(430px,56vh,640px);gap:12px}
+#slide-176 .content>p{padding:clamp(16px,1.5vw,25px) clamp(18px,1.8vw,30px);font-size:clamp(23px,1.65vw,31px);line-height:1.65}
 @media(max-width:800px){
- #slide-156 .content .steps{min-height:0;gap:8px;margin-top:10px}
- #slide-156 .content .steps li{min-height:74px;padding:14px 16px;font-size:21px;line-height:1.6}
+ #slide-156 .content .steps{min-height:0;gap:7px;margin-top:8px}
+ #slide-156 .content .steps li{min-height:64px;padding:11px 14px;font-size:20px;line-height:1.5}
  #slide-172 .content{min-height:0;padding:8px 0 18px}
  #slide-172 .content>p{min-height:55vh;padding:28px 22px;font-size:28px;line-height:1.75}
- #slide-176 .content{min-height:0;gap:12px}
- #slide-176 .content>p{padding:20px 18px;font-size:23px;line-height:1.8}
+ #slide-176 .content{min-height:0;gap:10px}
+ #slide-176 .content>p{padding:12px 14px;font-size:19px;line-height:1.65}
 }
 .hero-slide .kicker{margin:0 0 12px;color:var(--blue);font:700 15px var(--mono);letter-spacing:.08em}
 @media(max-width:800px){.hero-slide .kicker{font-size:12px;margin-bottom:8px}}
