@@ -185,3 +185,22 @@ html,body{font-size:19px;line-height:1.65}
 .slide.faq-short .content p{margin:0;padding:18px 22px;background:#fff;border-left:4px solid var(--lime);border-radius:5px}
 #slide-179 .content p{margin-top:0}
 @media(max-width:800px){#slide-154 .faq-index{grid-template-columns:1fr;gap:8px}#slide-154 .faq-index li{min-height:0;font-size:17px;padding:11px 12px 11px 44px}.slide.faq-short .content{font-size:19px;line-height:1.75}.slide.faq-short .content p{padding:15px 16px}}
+
+
+/* 指定页面扩展：仅放大各页原有内容 */
+#slide-154 .faq-index{grid-template-columns:1fr;gap:14px;margin-top:18px}
+#slide-154 .faq-index li{min-height:clamp(76px,10.5vh,112px);padding:17px 24px 17px 64px;font-size:clamp(23px,1.8vw,34px);line-height:1.4}
+#slide-154 .faq-index li::before{left:20px;font-size:17px}
+#slide-155 .content,#slide-163 .content,#slide-168 .content{display:flex;align-items:stretch;min-height:clamp(300px,48vh,560px)}
+#slide-155 .content p,#slide-163 .content p,#slide-168 .content p{display:flex;align-items:center;width:100%;padding:clamp(28px,4vw,64px);font-size:clamp(30px,2.5vw,46px);line-height:1.75}
+#slide-179 .content{display:flex;align-items:stretch;min-height:clamp(360px,55vh,640px)}
+#slide-179 .content p{display:flex;align-items:center;width:100%;margin:0;padding:clamp(36px,5vw,76px);background:#fff;border-left:6px solid var(--lime);border-radius:5px;font-size:clamp(32px,2.8vw,50px);line-height:1.85}
+@media(max-width:800px){
+ #slide-154 .faq-index{grid-template-columns:1fr;gap:8px}
+ #slide-154 .faq-index li{min-height:74px;font-size:20px;padding:14px 14px 14px 48px}
+ #slide-154 .faq-index li::before{left:12px;font-size:13px}
+ #slide-155 .content,#slide-163 .content,#slide-168 .content,#slide-179 .content{min-height:0}
+ #slide-155 .content p,#slide-163 .content p,#slide-168 .content p,#slide-179 .content p{font-size:25px;line-height:1.7;padding:26px 22px;min-height:42vh}
+}
+.hero-slide .kicker{margin:0 0 12px;color:var(--blue);font:700 15px var(--mono);letter-spacing:.08em}
+@media(max-width:800px){.hero-slide .kicker{font-size:12px;margin-bottom:8px}}
