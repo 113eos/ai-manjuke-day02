@@ -8,7 +8,7 @@
  const slides=[...document.querySelectorAll('.slide')], map=document.getElementById('coursemap'), dir=document.getElementById('directory'), materials=document.getElementById('materials'), items=document.getElementById('directory-items');
  const groups=new Map();
  slides.forEach((s,i)=>{const c=s.dataset.ch; if(!groups.has(c))groups.set(c,[]);const a=document.createElement('a');a.href='#slide-'+(i+1);a.dataset.slide=String(i+1);a.innerHTML=`<small>${String(i+1).padStart(2,'0')}</small><span>${s.dataset.title}</span>`;groups.get(c).push(a)});
- const names=['课程导览','第一部分｜工具工作流与视频生成','第二部分｜常见问题','第三部分｜视频生成的优化提升技巧','第四部分｜生成限制与视听参考','第五部分｜补基础','课后作业'];
+ const names=['课程导览','第一部分｜工具工作流与视频生成','第二部分｜常见问题','第三部分｜视频生成的优化提升技巧','第四部分｜生成限制与视听参考','第五部分｜补基础','课后作业','常见问题解决方案整理'];
  const summaries=['学习目标与当天主线。','从 LibTV 画布或小云雀短剧工作室进入，梳理资料、选择模型、准备提示词，并完成工具实操与视频生成。','回看生成结果，识别问题并把差异说具体。','学习参考材料、镜头规划、关键帧、分镜板与动作设计等视频优化方法。','查看 2.0 / 2.5 任务限制，以及参考视频、音频等视听参考。','查找 Skill、了解 sd2-pe / sd25-pe 提示词优化，并完成剪映初剪。','完成三分钟优化视频和剪映初剪，整理提示词、参考材料与修订记录。'];
  const mapItems=document.getElementById('map-items');
  groups.forEach((links,c)=>{const g=document.createElement('section');g.className='directory-group';const h=document.createElement('h3');h.textContent=names[+c]||'课程内容';g.append(h,...links);items.append(g);const first=links[0]?.href.match(/slide-(\d+)/)?.[1];if(first){const card=document.createElement('a');card.className='mapcard';card.href='#slide-'+first;card.dataset.slide=first;card.innerHTML=`<span>${String(+c).padStart(2,'0')} / ${links.length} 页</span><b>${names[+c]||'课程内容'}</b><small>${summaries[+c]||''}</small><small>第 ${first} 页起 · 点击进入</small>`;mapItems.append(card)}});
